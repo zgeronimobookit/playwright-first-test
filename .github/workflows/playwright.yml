@@ -2,9 +2,9 @@ name: Playwright Tests (Docker)
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [ testbranch, master ]
   pull_request:
-    branches: [ main, master ]
+    branches: [ testbranch, master ]
 
 jobs:
   test:
